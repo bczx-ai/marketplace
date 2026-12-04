@@ -1,6 +1,6 @@
 {
   "name": "design",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "用对话生成幻灯片、网页原型、海报等设计稿，在面板里预览、微调并导出。",
   "author": {
     "name": "DevCube"

@@ -2,7 +2,7 @@
   "$schema": "https://brain.zhonganinfo.com/schemas/plugin-extension/v1.json",
   "schemaVersion": 1,
   "publisherId": "devcube",
-  "releaseNotes": "优化参考文件选择、设计修订与模板预览，修复工作台误打开无关页面，并缩减安装包体积。设计系统优先约束颜色与字体，改稿保留原文件；多页幻灯片模板可逐页预览，修复两个模板内容显示不完整的问题。附带 333 个设计技能和 4 条设计规则。",
+  "releaseNotes": "修复在含大量 HTML 文件或多页设计稿的项目中打开设计平台报错「Extension capability 并发超过限制」的问题；收敛扩展内文件读写并发，修复模板探测缓存误标及多页指纹异常中断，避免空项目打开面板时自动生成 design.md，减少设计系统与模板页打开时的无效扫描。附带 333 个设计技能和 4 条设计规则。",
   "compatibility": {
     "brain": ">=2.0.0"
   },
