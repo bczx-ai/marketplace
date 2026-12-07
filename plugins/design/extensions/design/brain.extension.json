@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "extensionId": "devcube.design",
-  "version": "0.4.97",
+  "version": "0.4.98",
   "publisher": "devcube",
   "runtimeKind": "trusted-node",
   "dist": {
     "type": "url",
-    "url": "https://download-app.aidevops.top/marketplace/extensions/devcube.design/0.4.97/devcube.design-0.4.97.brain-ext",
-    "size": 94450223,
-    "sha256": "9693d1b64b0ca717dfec20b773a19bb013906b9e32d043e250d41ac204288424"
+    "url": "https://download-app.aidevops.top/marketplace/extensions/devcube.design/0.4.98/devcube.design-0.4.98.brain-ext",
+    "size": 94450837,
+    "sha256": "3fc7b519a048f7eaaaec69aa85967eb8a77c92c42e711e911432c337411aa335"
   }
 }
